@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ststudios.bloxiva",
+      "sha256_cert_fingerprints": [
+        "C1:BA:F2:E7:8D:15:20:8D:A6:62:6D:8B:45:CE:AC:A7:8F:90:A6:ED:60:F2:E4:25:5F:7A:78:C9:B0:2C:0E:9A",
+        "27:C7:96:CF:51:FD:B6:A6:49:3F:12:31:8B:10:21:C8:A0:75:BB:57:75:F9:0B:74:AB:E4:2A:96:EE:E4:EE:3C",
+        "1D:EA:DF:30:9F:95:95:7D:01:B6:F2:2C:95:BD:21:88:EB:E6:82:A2:A9:67:60:56:81:53:E4:61:0F:53:B9:F9",
+        "0A:F5:B6:63:AA:72:12:20:A8:08:44:FE:0A:4B:76:A3:25:3C:8F:89:E2:3A:F2:58:6A:4E:9A:D1:8D:29:6D:38"
+      ]
+    }
+  }
+]
